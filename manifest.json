@@ -2,7 +2,7 @@
   "name": "JARVIS - AI Assistant",
   "short_name": "JARVIS",
   "description": "Controle seu PC remotamente com o JARVIS",
-  "start_url": "/",
+  "start_url": "./",
   "display": "standalone",
   "background_color": "#050a14",
   "theme_color": "#050a14",
@@ -21,6 +21,10 @@
       "purpose": "any maskable"
     }
   ],
-  "categories": ["utilities", "productivity"],
-  "lang": "pt-BR"
+  "categories": [
+    "utilities",
+    "productivity"
+  ],
+  "lang": "pt-BR",
+  "scope": "./"
 }
